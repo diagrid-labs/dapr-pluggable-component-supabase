@@ -1,3 +1,5 @@
+**Archived.** This repo is no longer maintained and uses outdated versions of .NET and Dapr. See [the Dapr docs on pluggable components](https://docs.dapr.io/developing-applications/develop-components/pluggable-components/) instead.
+
 # Dapr pluggable Supabase state store component
 
 A demo [Dapr](https://docs.dapr.io/) pluggable component that uses Supabase as the state store.
